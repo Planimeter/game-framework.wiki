@@ -8,7 +8,7 @@ It’s pretty easy to get started with lgameframework, just check out these code
 
 ```lua
 function framework.draw()
-	framework.graphics.print("Hello World!", 400, 300)
+	framework.graphics.print( "Hello World!", 400, 300 )
 end
 ```
 
@@ -16,10 +16,10 @@ end
 
 ```lua
 function framework.load()
-	whale = framework.graphics.newImage("whale.png")
+	whale = framework.graphics.newImage( "whale.png" )
 end
 function framework.draw()
-	framework.graphics.draw(whale, 300, 200)
+	framework.graphics.draw( whale, 300, 200 )
 end
 ```
 
@@ -27,7 +27,7 @@ end
 
 ```lua
 function framework.load()
-	sound = framework.audio.newSource("music.ogg")
-	framework.audio.play(sound)
+	sound = framework.audio.newSource( "music.ogg" )
+	framework.audio.play( sound )
 end
 ```
