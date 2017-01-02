@@ -2,6 +2,10 @@ Graphics module
 
 ## Methods
 
+**Primitives**
+* [`graphics.polygon()`](graphics.polygon)
+* [`graphics.rectangle()`](graphics.rectangle)
+
 **Drawables**
 * [`graphics.newImage()`](graphics.newImage)
 * [`graphics.draw()`](graphics.draw)
