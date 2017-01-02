@@ -6,6 +6,13 @@ Graphics module
 * [`graphics.polygon()`](graphics.polygon)
 * [`graphics.rectangle()`](graphics.rectangle)
 
+**Transformations**
+* [`graphics.push()`](graphics.push)
+* [`graphics.pop()`](graphics.pop)
+* [`graphics.scale()`](graphics.scale)
+* [`graphics.translate()`](graphics.translate)
+* [`graphics.origin()`](graphics.origin)
+
 **Drawables**
 * [`graphics.newImage()`](graphics.newImage)
 * [`graphics.draw()`](graphics.draw)
@@ -15,10 +22,6 @@ Graphics module
 * [`graphics.setColor()`](graphics.setColor)
 
 **OpenGL**
-* [`graphics.newVertexArray()`](graphics.newVertexArray)
-* [`graphics.newVertexBuffer()`](graphics.newVertexBuffer)
-* [`graphics.setVertexArray()`](graphics.setVertexArray)
-* [`graphics.setVertexBuffer()`](graphics.setVertexBuffer)
 * [`graphics.getSize()`](graphics.getSize)
 * [`graphics.clear()`](graphics.clear)
 
@@ -27,8 +30,3 @@ Graphics module
 * [`graphics.linkShader()`](graphics.linkShader)
 * [`graphics.getShader()`](graphics.getShader)
 * [`graphics.setShader()`](graphics.setShader)
-* [`graphics.setDefaultShader()`](graphics.setDefaultShader)
-* [`graphics.set2DVertexAttributes()`](graphics.set2DVertexAttributes)
-* [`graphics.setOrthographicProjection()`](graphics.setOrthographicProjection)
-* [`graphics.createDefaultTexture()`](graphics.createDefaultTexture)
-* [`graphics.getDefaultTexture()`](graphics.getDefaultTexture)
