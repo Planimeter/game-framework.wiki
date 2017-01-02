@@ -11,6 +11,6 @@ Sign in to GitHub, navigate to [`Planimeter/lgameframework`](https://github.com/
 Run
 ---
 
-```sh
+```bash
 luajit framework/init.lua
 ```
