@@ -25,7 +25,7 @@ end
 
 ## Playing a sound
 
-``lua
+```lua
 function framework.load()
 	sound = framework.audio.newSource("music.ogg")
 	framework.audio.play(sound)
