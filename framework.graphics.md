@@ -3,8 +3,8 @@ Graphics module
 ## Methods
 
 **Drawables**
-* [`graphics.draw()`](graphics.draw)
 * [`graphics.newImage()`](graphics.newImage)
+* [`graphics.draw()`](graphics.draw)
 
 **State**
 * [`graphics.getColor()`](graphics.getColor)
