@@ -1,11 +1,15 @@
 Graphics module
 
-Methods
--------
+## Methods
 
-* [`graphics.clear()`](graphics.clear)
+**Drawables**
 * [`graphics.draw()`](graphics.draw)
-* [`graphics.getColor()`](graphics.getColor)
-* [`graphics.getSize()`](graphics.getSize)
 * [`graphics.newImage()`](graphics.newImage)
+
+**State**
+* [`graphics.getColor()`](graphics.getColor)
 * [`graphics.setColor()`](graphics.setColor)
+
+**OpenGL**
+* [`graphics.getSize()`](graphics.getSize)
+* [`graphics.clear()`](graphics.clear)
