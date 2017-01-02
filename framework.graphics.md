@@ -1,5 +1,3 @@
-# framework.graphics
-
 Graphics module
 
 Methods
