@@ -21,3 +21,14 @@ Graphics module
 * [`graphics.setVertexBuffer()`](graphics.setVertexBuffer)
 * [`graphics.getSize()`](graphics.getSize)
 * [`graphics.clear()`](graphics.clear)
+
+**Shaders**
+* [`graphics.newShader()`](graphics.newShader)
+* [`graphics.linkShader()`](graphics.linkShader)
+* [`graphics.getShader()`](graphics.getShader)
+* [`graphics.setShader()`](graphics.setShader)
+* [`graphics.setDefaultShader()`](graphics.setDefaultShader)
+* [`graphics.set2DVertexAttributes()`](graphics.set2DVertexAttributes)
+* [`graphics.setOrthographicProjection()`](graphics.setOrthographicProjection)
+* [`graphics.createDefaultTexture()`](graphics.createDefaultTexture)
+* [`graphics.getDefaultTexture()`](graphics.getDefaultTexture)
