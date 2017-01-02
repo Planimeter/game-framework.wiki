@@ -18,6 +18,7 @@ end
 function framework.load()
 	whale = framework.graphics.newImage( "whale.png" )
 end
+
 function framework.draw()
 	framework.graphics.draw( whale, 300, 200 )
 end
