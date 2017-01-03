@@ -19,6 +19,8 @@
 * [restore](restore)
 * [mousefocus](mousefocus)
 * [focus](focus)
+* [keypressed](keypressed)
+* [keyreleased](keyreleased)
 * [update](update)
 * [draw](draw)
 * [quit](quit)
