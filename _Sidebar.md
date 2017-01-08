@@ -3,7 +3,6 @@
 * [framework.graphics](framework.graphics)
 * [framework.filesystem](framework.filesystem)
 * [framework.keyboard](framework.keyboard)
-* [framework.math](framework.math)
 * [framework.mouse](framework.mouse)
 * [framework.physics](framework.physics)
 * [framework.timer](framework.timer)
