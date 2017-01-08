@@ -5,6 +5,7 @@
 * [framework.keyboard](framework.keyboard)
 * [framework.math](framework.math)
 * [framework.mouse](framework.mouse)
+* [framework.physics](framework.physics)
 * [framework.timer](framework.timer)
 * [framework.window](framework.window)
 
