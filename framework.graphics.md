@@ -15,6 +15,7 @@ Graphics module
 
 **Drawables**
 * [`graphics.newImage()`](graphics.newImage)
+* [`graphics.newFont()`](graphics.newFont)
 * [`graphics.draw()`](graphics.draw)
 
 **State**
