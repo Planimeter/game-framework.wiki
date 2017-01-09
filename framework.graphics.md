@@ -15,8 +15,13 @@ Graphics module
 
 **Drawables**
 * [`graphics.newImage()`](graphics.newImage)
-* [`graphics.newFont()`](graphics.newFont)
 * [`graphics.draw()`](graphics.draw)
+
+**Type**
+* [`graphics.newFont()`](graphics.newFont)
+* [`graphics.getFont()`](graphics.getFont)
+* [`graphics.setFont()`](graphics.setFont)
+* [`graphics.print()`](graphics.print)
 
 **State**
 * [`graphics.getColor()`](graphics.getColor)
