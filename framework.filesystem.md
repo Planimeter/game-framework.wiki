@@ -2,9 +2,9 @@ Filesystem module
 
 ## Methods
 
-* [`filesystem.exists()`](filesystem.exists)
-* [`filesystem.getLastModified()`](filesystem.getLastModified)
-* [`filesystem.isDirectory()`](filesystem.isDirectory)
-* [`filesystem.isFile()`](filesystem.isFile)
-* [`filesystem.mount()`](filesystem.mount)
-* [`filesystem.read()`](filesystem.read)
+* [`framework.filesystem.exists()`](framework.filesystem.exists)
+* [`framework.filesystem.getLastModified()`](framework.filesystem.getLastModified)
+* [`framework.filesystem.isDirectory()`](framework.filesystem.isDirectory)
+* [`framework.filesystem.isFile()`](framework.filesystem.isFile)
+* [`framework.filesystem.mount()`](framework.filesystem.mount)
+* [`framework.filesystem.read()`](framework.filesystem.read)
