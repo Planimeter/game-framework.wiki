@@ -9,9 +9,9 @@ Graphics module
 **Transformations**
 * [`graphics.push()`](graphics.push)
 * [`graphics.pop()`](graphics.pop)
+* [`graphics.origin()`](graphics.origin)
 * [`graphics.scale()`](graphics.scale)
 * [`graphics.translate()`](graphics.translate)
-* [`graphics.origin()`](graphics.origin)
 
 **Drawables**
 * [`graphics.newImage()`](graphics.newImage)
