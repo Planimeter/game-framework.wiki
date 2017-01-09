@@ -15,4 +15,6 @@ framework.graphics.polygon( "fill", {
 	width / 4,         height - height / 4  -- Vertex 3 (X, Y)
 } )
 ```
- 
+
+### See also
+* [`graphics.rectangle()`](graphics.rectangle)
