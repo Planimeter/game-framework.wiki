@@ -1,5 +1,4 @@
 ## framework.graphics.polygon( mode, vertices )
-
 Draws a polygon
 
 ### Arguments
