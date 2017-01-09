@@ -3,37 +3,37 @@ Graphics module
 ## Methods
 
 **Primitives**
-* [`graphics.polygon()`](graphics.polygon)
-* [`graphics.rectangle()`](graphics.rectangle)
+* [`framework.graphics.polygon()`](framework.graphics.polygon)
+* [`framework.graphics.rectangle()`](framework.graphics.rectangle)
 
 **Transformations**
-* [`graphics.push()`](graphics.push)
-* [`graphics.pop()`](graphics.pop)
-* [`graphics.origin()`](graphics.origin)
-* [`graphics.scale()`](graphics.scale)
-* [`graphics.translate()`](graphics.translate)
+* [`framework.graphics.push()`](framework.graphics.push)
+* [`framework.graphics.pop()`](framework.graphics.pop)
+* [`framework.graphics.origin()`](framework.graphics.origin)
+* [`framework.graphics.scale()`](framework.graphics.scale)
+* [`framework.graphics.translate()`](framework.graphics.translate)
 
 **Drawables**
-* [`graphics.newImage()`](graphics.newImage)
-* [`graphics.draw()`](graphics.draw)
+* [`framework.graphics.newImage()`](framework.graphics.newImage)
+* [`framework.graphics.draw()`](framework.graphics.draw)
 
 **Type**
-* [`graphics.newFont()`](graphics.newFont)
-* [`graphics.getFont()`](graphics.getFont)
-* [`graphics.setFont()`](graphics.setFont)
-* [`graphics.print()`](graphics.print)
+* [`framework.graphics.newFont()`](framework.graphics.newFont)
+* [`framework.graphics.getFont()`](framework.graphics.getFont)
+* [`framework.graphics.setFont()`](framework.graphics.setFont)
+* [`framework.graphics.print()`](framework.graphics.print)
 
 **State**
-* [`graphics.getColor()`](graphics.getColor)
-* [`graphics.setColor()`](graphics.setColor)
+* [`framework.graphics.getColor()`](framework.graphics.getColor)
+* [`framework.graphics.setColor()`](framework.graphics.setColor)
 
 **OpenGL**
-* [`graphics.getSize()`](graphics.getSize)
-* [`graphics.setVSync()`](graphics.setVSync)
-* [`graphics.clear()`](graphics.clear)
+* [`framework.graphics.getSize()`](framework.graphics.getSize)
+* [`framework.graphics.setVSync()`](framework.graphics.setVSync)
+* [`framework.graphics.clear()`](framework.graphics.clear)
 
 **Shaders**
-* [`graphics.newShader()`](graphics.newShader)
-* [`graphics.linkShader()`](graphics.linkShader)
-* [`graphics.getShader()`](graphics.getShader)
-* [`graphics.setShader()`](graphics.setShader)
+* [`framework.graphics.newShader()`](framework.graphics.newShader)
+* [`framework.graphics.linkShader()`](framework.graphics.linkShader)
+* [`framework.graphics.getShader()`](framework.graphics.getShader)
+* [`framework.graphics.setShader()`](framework.graphics.setShader)
