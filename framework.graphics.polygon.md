@@ -1,4 +1,4 @@
-## graphics.polygon( mode, vertices )
+## framework.graphics.polygon( mode, vertices )
 
 ### Arguments
 | Param        | Type     | Details              |
@@ -17,4 +17,4 @@ framework.graphics.polygon( "fill", {
 ```
 
 ### See also
-* [`graphics.rectangle()`](graphics.rectangle)
+* [`framework.graphics.rectangle()`](framework.graphics.rectangle)
