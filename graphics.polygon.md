@@ -1,10 +1,12 @@
 ## graphics.polygon( mode, vertices )
 
-* `string` `mode`
-* `table` `vertices`
+### Arguments
+| Param        | Type     | Details                      |
+| ------------ | -------- | ---------------------------- |
+| mode         | `string` | `"line"` or `"fill"`         |
+| vertices     | `table`  | table of x and y coordinates |
 
 ### Usage
-
 ```lua
 local width, height = framework.graphics.getSize()
 framework.graphics.polygon( "fill", {
