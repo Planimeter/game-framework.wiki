@@ -2,4 +2,4 @@ Mouse module
 
 ## Methods
 
-* [`mouse.setVisible()`](mouse.setVisible)
+* [`framework.mouse.setVisible()`](framework.mouse.setVisible)
