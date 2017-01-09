@@ -28,7 +28,6 @@ Graphics module
 * [`graphics.setColor()`](graphics.setColor)
 
 **OpenGL**
-* [`graphics.getDrawCalls()`](graphics.getDrawCalls)
 * [`graphics.getSize()`](graphics.getSize)
 * [`graphics.setVSync()`](graphics.setVSync)
 * [`graphics.clear()`](graphics.clear)
