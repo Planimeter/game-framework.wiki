@@ -9,5 +9,7 @@
 | width        | `number` | width of rectangle   |
 | height       | `number` | height of rectangle  |
 
+### Usage
+
 ### See also
 * [`graphics.polygon()`](graphics.polygon)
