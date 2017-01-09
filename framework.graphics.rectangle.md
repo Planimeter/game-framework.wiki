@@ -1,4 +1,5 @@
-## graphics.rectangle( mode, x, y, width, height )
+## framework.graphics.rectangle( mode, x, y, width, height )
+Draws a rectangle
 
 ### Arguments
 | Param        | Type     | Details              |
@@ -12,4 +13,4 @@
 ### Usage
 
 ### See also
-* [`graphics.polygon()`](graphics.polygon)
+* [`framework.graphics.polygon()`](framework.graphics.polygon)
