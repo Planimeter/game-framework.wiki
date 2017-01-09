@@ -1,10 +1,10 @@
 ## graphics.polygon( mode, vertices )
 
 ### Arguments
-| Param        | Type     | Details                      |
-| ------------ | -------- | ---------------------------- |
-| mode         | `string` | `"line"` or `"fill"`         |
-| vertices     | `table`  | table of x and y coordinates |
+| Param        | Type     | Details              |
+| ------------ | -------- | -------------------- |
+| mode         | `string` | `"line"` or `"fill"` |
+| vertices     | `table`  | x and y coordinates  |
 
 ### Usage
 ```lua
