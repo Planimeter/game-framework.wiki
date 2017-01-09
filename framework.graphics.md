@@ -29,6 +29,7 @@ Graphics module
 
 **OpenGL**
 * [`graphics.getSize()`](graphics.getSize)
+* [`graphics.setVSync()`](graphics.setVSync)
 * [`graphics.clear()`](graphics.clear)
 
 **Shaders**
