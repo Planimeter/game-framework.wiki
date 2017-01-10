@@ -1,6 +1,7 @@
 **Modules**
 
 * [framework.graphics](framework.graphics)
+* [framework.audio](framework.audio)
 * [framework.filesystem](framework.filesystem)
 * [framework.keyboard](framework.keyboard)
 * [framework.mouse](framework.mouse)
