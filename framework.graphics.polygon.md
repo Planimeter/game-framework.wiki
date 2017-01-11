@@ -2,10 +2,10 @@
 Draws a polygon
 
 ### Arguments
-| Param        | Type     | Details              |
-| ------------ | -------- | -------------------- |
-| mode         | `string` | `"line"` or `"fill"` |
-| vertices     | `table`  | x and y coordinates  |
+| Param    | Type     | Details              |
+| -------- | -------- | -------------------- |
+| mode     | `string` | `"line"` or `"fill"` |
+| vertices | `table`  | x and y coordinates  |
 
 ### Usage
 ```lua
