@@ -1,5 +1,5 @@
 ## framework.draw()
-Called each frame to draw to the screen
+Called each frame to draw to the window
 
 ### Usage
 ```lua
