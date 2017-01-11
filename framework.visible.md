@@ -2,9 +2,9 @@
 Called when the window has been shown or hidden
 
 ### Arguments
-| Param        | Type      | Details       |
-| ------------ | --------- | ------------- |
-| visible      | `boolean` | visible state |
+| Param   | Type      | Details       |
+| ------- | --------- | ------------- |
+| visible | `boolean` | visible state |
 
 ### Usage
 ```lua
