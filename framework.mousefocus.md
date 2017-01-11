@@ -1,6 +1,11 @@
 ## framework.mousefocus( focus )
 Called when the window has gained or lost mouse focus
 
+### Arguments
+| Param | Type      | Details     |
+| ----- | --------- | ----------- |
+| focus | `boolean` | focus state |
+
 ### Usage
 ```lua
 function framework.mousefocus( focus )
