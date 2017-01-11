@@ -2,9 +2,9 @@
 Called when lgameframework has loaded
 
 ### Arguments
-| Param        | Type     | Details            |
-| ------------ | -------- | ------------------ |
-| arg          | `table`  | table of arguments |
+| Param | Type    | Details            |
+| ----- | ------- | ------------------ |
+| arg   | `table` | table of arguments |
 
 ### Usage
 ```lua
