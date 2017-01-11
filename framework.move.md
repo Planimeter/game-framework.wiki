@@ -2,10 +2,10 @@
 Called when the window has been moved
 
 ### Arguments
-| Param        | Type     | Details      |
-| ------------ | -------- | ------------ |
-| x            | `number` | x coordinate |
-| y            | `number` | y coordinate |
+| Param | Type     | Details      |
+| ----- | -------- | ------------ |
+| x     | `number` | x coordinate |
+| y     | `number` | y coordinate |
 
 ### Usage
 ```lua
