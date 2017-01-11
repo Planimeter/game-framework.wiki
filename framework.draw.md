@@ -7,5 +7,6 @@ This behavior can be used to create dedicated servers.
 ### Usage
 ```lua
 function framework.draw()
+	framework.graphics.print( "Hello World!", 400, 300 )
 end
 ```
