@@ -1,5 +1,5 @@
 ## framework.load( arg )
-Called when lgameframework loads
+Called when lgameframework has loaded
 
 ### Arguments
 | Param        | Type     | Details            |
