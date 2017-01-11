@@ -1,5 +1,5 @@
 ## framework.visible( visible )
-Called when the window is shown or hidden
+Called when the window has been shown or hidden
 
 ### Arguments
 | Param        | Type      | Details       |
