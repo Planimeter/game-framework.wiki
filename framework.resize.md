@@ -2,10 +2,10 @@
 Called when the window has been resized
 
 ### Arguments
-| Param        | Type     | Details              |
-| ------------ | -------- | -------------------- |
-| width        | `number` | width of the window  |
-| height       | `number` | height of the window |
+| Param  | Type     | Details              |
+| ------ | -------- | -------------------- |
+| width  | `number` | width of the window  |
+| height | `number` | height of the window |
 
 ### Usage
 ```lua
