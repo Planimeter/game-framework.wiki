@@ -1,5 +1,5 @@
 ## framework.move( x, y )
-Called when the window is moved
+Called when the window has been moved
 
 ### Arguments
 | Param        | Type     | Details      |
@@ -10,6 +10,6 @@ Called when the window is moved
 ### Usage
 ```lua
 function framework.move( x, y )
-	print( "The window was moved to (" .. x .. ", " .. y .. ")." )
+	print( "The window has been moved to (" .. x .. ", " .. y .. ")." )
 end
 ```
