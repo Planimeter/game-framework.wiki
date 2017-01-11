@@ -1,7 +1,7 @@
 ## framework.draw()
 Called each frame to draw to the window
 
-If the `graphics` module is not loaded, this callback is not called
+If the `framework.graphics` module is not loaded, this callback is not called
 
 ### Usage
 ```lua
