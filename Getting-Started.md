@@ -7,5 +7,5 @@ Sign in to GitHub, navigate to [`Planimeter/lgameframework`](https://github.com/
 ## Run
 
 ```bash
-luajit framework/init.lua
+lgf
 ```
