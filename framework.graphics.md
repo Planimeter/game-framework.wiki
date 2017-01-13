@@ -10,6 +10,7 @@ Graphics module
 * [`framework.graphics.push()`](framework.graphics.push)
 * [`framework.graphics.pop()`](framework.graphics.pop)
 * [`framework.graphics.origin()`](framework.graphics.origin)
+* [`framework.graphics.rotate()`](framework.graphics.rotate)
 * [`framework.graphics.scale()`](framework.graphics.scale)
 * [`framework.graphics.translate()`](framework.graphics.translate)
 
