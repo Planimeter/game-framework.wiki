@@ -5,6 +5,7 @@
 * [framework.filesystem](framework.filesystem)
 * [framework.keyboard](framework.keyboard)
 * [framework.mouse](framework.mouse)
+* [framework.sound](framework.sound)
 * [framework.physics](framework.physics)
 * [framework.timer](framework.timer)
 * [framework.window](framework.window)
