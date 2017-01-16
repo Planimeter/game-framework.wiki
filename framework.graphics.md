@@ -1,7 +1,6 @@
 Graphics module
 
 ## Methods
-
 **Primitives**
 * [`framework.graphics.polygon()`](framework.graphics.polygon)
 * [`framework.graphics.rectangle()`](framework.graphics.rectangle)
