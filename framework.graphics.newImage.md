@@ -2,7 +2,7 @@
 Loads an image
 
 ### Arguments
-| Param    | Type     | Details.      |
+| Param    | Type     | Details       |
 | -------- | -------- | ------------- |
 | filename | `string` | image to load |
 
