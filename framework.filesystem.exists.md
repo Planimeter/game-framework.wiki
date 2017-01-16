@@ -7,3 +7,10 @@ Determine if a file exists in the search path
 | filename | `string` | filename |
 
 ### Usage
+```lua
+if ( framework.filesystem.exists( "conf.lua" ) ) then
+	-- ...
+end
+```
+
+### See also
