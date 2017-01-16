@@ -4,7 +4,7 @@ Loads a sound
 ### Arguments
 | Param    | Type     | Details.      |
 | -------- | -------- | ------------- |
-| filename | `string` | path to sound |
+| filename | `string` | sound to load |
 
 ### Usage
 ```lua
