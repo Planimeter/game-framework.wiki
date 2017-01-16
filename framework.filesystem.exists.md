@@ -14,3 +14,5 @@ end
 ```
 
 ### See also
+* [`framework.filesystem.isFile()`](framework.filesystem.isFile)
+* [`framework.filesystem.isDirectory()`](framework.filesystem.isDirectory)
