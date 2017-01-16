@@ -1,7 +1,6 @@
 Filesystem module
 
 ## Methods
-
 * [`framework.filesystem.exists()`](framework.filesystem.exists)
 * [`framework.filesystem.getLastModified()`](framework.filesystem.getLastModified)
 * [`framework.filesystem.isDirectory()`](framework.filesystem.isDirectory)
