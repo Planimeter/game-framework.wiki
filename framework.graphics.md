@@ -16,6 +16,7 @@ Graphics module
 **Drawables**
 * [`framework.graphics.newImage()`](framework.graphics.newImage)
 * [`framework.graphics.newFramebuffer()`](framework.graphics.newFramebuffer)
+* [`framework.graphics.newModel()`](framework.graphics.newModel)
 * [`framework.graphics.draw()`](framework.graphics.draw)
 * [`framework.graphics.getFramebuffer()`](framework.graphics.getFramebuffer)
 * [`framework.graphics.setFramebuffer()`](framework.graphics.setFramebuffer)
