@@ -17,6 +17,8 @@ Graphics module
 * [`framework.graphics.newImage()`](framework.graphics.newImage)
 * [`framework.graphics.newFramebuffer()`](framework.graphics.newFramebuffer)
 * [`framework.graphics.draw()`](framework.graphics.draw)
+* [`framework.graphics.getFramebuffer()`](framework.graphics.getFramebuffer)
+* [`framework.graphics.setFramebuffer()`](framework.graphics.setFramebuffer)
 
 **Type**
 * [`framework.graphics.newFont()`](framework.graphics.newFont)
