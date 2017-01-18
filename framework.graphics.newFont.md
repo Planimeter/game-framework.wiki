@@ -9,4 +9,5 @@ Loads a font
 ### Usage
 
 ### See also
+* [`framework.graphics.getFont()`](framework.graphics.getFont)
 * [`framework.graphics.setFont()`](framework.graphics.setFont)
