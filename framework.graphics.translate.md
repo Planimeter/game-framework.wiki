@@ -24,3 +24,8 @@ function framework.draw()
 	framework.graphics.pop()
 end
 ```
+
+### See also
+* [`framework.graphics.origin()`](framework.graphics.origin)
+* [`framework.graphics.rotate()`](framework.graphics.rotate)
+* [`framework.graphics.scale()`](framework.graphics.scale)
