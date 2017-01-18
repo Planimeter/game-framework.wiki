@@ -2,7 +2,7 @@
 Translates the `model` coordinates
 
 ### Arguments
-| Param.    | Type     | Details       |
+| Param     | Type     | Details       |
 | --------- | -------- | ------------- |
 | x         | `number` | x translation |
 | y         | `number` | y translation |
