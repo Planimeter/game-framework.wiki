@@ -1,5 +1,5 @@
 ## framework.graphics.translate( x, y, z )
-Translates the `model` transformation
+Translates the `model` coordinates
 
 ### Arguments
 | Param | Type     | Details       |
