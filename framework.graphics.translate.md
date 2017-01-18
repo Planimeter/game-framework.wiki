@@ -1,6 +1,13 @@
 ## framework.graphics.translate( x, y, z )
 Translates the `model` transformation
 
+### Arguments
+| Param | Type     | Details       |
+| ----- | -------- | ------------- |
+| x     | `number` | x translation |
+| y     | `number` | y translation |
+| z     | `number` | z translation |
+
 ### Usage
 ```lua
 function framework.draw()
