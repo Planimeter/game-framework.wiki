@@ -10,7 +10,5 @@ Draws a rectangle
 | width  | `number` | width of rectangle   |
 | height | `number` | height of rectangle  |
 
-### Usage
-
 ### See also
 * [`framework.graphics.polygon()`](framework.graphics.polygon)
