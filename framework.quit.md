@@ -1,7 +1,7 @@
 ## framework.quit()
 Called when the user has requested to quit
 
-Returning `true` stops the application from closing
+If `true` is returned, the application will not close.
 
 ### Usage
 ```lua
