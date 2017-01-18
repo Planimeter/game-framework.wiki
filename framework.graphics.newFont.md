@@ -6,8 +6,6 @@ Loads a font
 | -------- | -------- | ------------ |
 | filename | `string` | font to load |
 
-### Usage
-
 ### See also
 * [`framework.graphics.getFont()`](framework.graphics.getFont)
 * [`framework.graphics.setFont()`](framework.graphics.setFont)
