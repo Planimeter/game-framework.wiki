@@ -6,7 +6,7 @@ Translates the `model` transformation
 | ----- | -------- | ------------- |
 | x     | `number` | x translation |
 | y     | `number` | y translation |
-| z     | `number` | z translation |
+| z (0) | `number` | z translation |
 
 ### Usage
 ```lua
