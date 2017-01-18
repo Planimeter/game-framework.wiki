@@ -2,11 +2,11 @@
 Translates the `model` coordinates
 
 ### Arguments
-| Param | Type     | Details       |
-| ----- | -------- | ------------- |
-| x     | `number` | x translation |
-| y     | `number` | y translation |
-| z (0) | `number` | z translation |
+| Param.    | Type     | Details       |
+| --------- | -------- | ------------- |
+| x         | `number` | x translation |
+| y         | `number` | y translation |
+| z **(0)** | `number` | z translation |
 
 ### Usage
 ```lua
