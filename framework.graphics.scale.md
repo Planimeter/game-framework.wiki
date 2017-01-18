@@ -2,7 +2,7 @@
 Scales the `model` coordinates
 
 ### Arguments
-| Param.    | Type     | Details   |
+| Param     | Type     | Details   |
 | --------- | -------- | --------- |
 | x         | `number` | x scaling |
 | y         | `number` | y scaling |
