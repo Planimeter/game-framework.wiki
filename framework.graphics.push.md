@@ -2,9 +2,9 @@
 Pushes a transformation onto the stack
 
 ### Arguments
-| Param | Type     | Details                                    |
-| ----- | -------- | ------------------------------------------ |
-| mode  | `string` | **`"model"`**, `"view"`, or `"projection"` |
+| Param              | Type     | Details                                |
+| ------------------ | -------- | -------------------------------------- |
+| mode **("model")** | `string` | `"model"`, `"view"`, or `"projection"` |
 
 ### Usage
 ```lua
