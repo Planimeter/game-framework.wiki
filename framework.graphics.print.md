@@ -2,9 +2,11 @@
 Draws text
 
 ### Arguments
-| Param | Type     | Details      |
-| ----- | -------- | ------------ |
-| text  | `string` | text to draw |
+| Param | Type     | Details       |
+| ----- | -------- | ------------- |
+| text  | `string` | text to draw  |
+| x     | `number` | x translation |
+| y     | `number` | y translation |
 
 ### Usage
 ```lua
