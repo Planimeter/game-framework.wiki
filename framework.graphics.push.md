@@ -1,4 +1,4 @@
-## framework.graphics.push( mode )
+## framework.graphics.push()
 Pushes a transformation onto the stack
 
 ### Usage
