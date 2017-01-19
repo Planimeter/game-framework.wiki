@@ -2,11 +2,12 @@
 Draws text
 
 ### Arguments
-| Param | Type     | Details       |
-| ----- | -------- | ------------- |
-| text  | `string` | text to draw  |
-| x     | `number` | x translation |
-| y     | `number` | y translation |
+| Param | Type     | Details          |
+| ----- | -------- | ---------------- |
+| text  | `string` | text to draw     |
+| x     | `number` | x translation    |
+| y     | `number` | y translation    |
+| r     | `number` | angle in radians |
 
 ### Usage
 ```lua
