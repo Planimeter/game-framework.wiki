@@ -28,3 +28,4 @@ end
 ### See also
 * [`framework.graphics.newFramebuffer()`](framework.graphics.newFramebuffer)
 * [`framework.graphics.getFramebuffer()`](framework.graphics.getFramebuffer)
+* [`framework.graphics.draw()`](framework.graphics.draw)
