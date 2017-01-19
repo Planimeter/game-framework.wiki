@@ -1,6 +1,8 @@
 ## framework.graphics.setPerspectiveProjection( fov, aspect, near, far )
 Creates a perspective projection matrix
 
+This function inherently manipulates the "projection" stack, and does not require calls to `framework.graphics.push()` or `framework.graphics.pop()`.
+
 ### Arguments
 | Param  | Type     | Details             |
 | ------ | -------- | ------------------- |
