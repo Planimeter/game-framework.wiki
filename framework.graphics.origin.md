@@ -1,5 +1,5 @@
 ## framework.graphics.origin()
-Resets the current `model` transformation
+Resets the current transformation
 
 ### See also
 * [`framework.graphics.rotate()`](framework.graphics.rotate)
