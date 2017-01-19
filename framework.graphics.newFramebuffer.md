@@ -31,3 +31,4 @@ end
 ### See also
 * [`framework.graphics.getFramebuffer()`](framework.graphics.getFramebuffer)
 * [`framework.graphics.setFramebuffer()`](framework.graphics.setFramebuffer)
+* [`framework.graphics.draw()`](framework.graphics.draw)
