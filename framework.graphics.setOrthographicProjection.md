@@ -1,7 +1,7 @@
 ## framework.graphics.setOrthographicProjection( width, height )
 Creates an orthographic projection matrix
 
-This function inherently manipulates the "projection" stack, and does not require calls to `framework.graphics.push()` or `framework.graphics.pop()`.
+This function inherently manipulates the `"projection"` stack, and does not require calls to `framework.graphics.push()` or `framework.graphics.pop()`.
 
 ### Arguments
 | Param  | Type     | Details                          |
