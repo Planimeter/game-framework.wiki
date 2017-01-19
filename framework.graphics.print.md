@@ -8,6 +8,8 @@ Draws text
 | x     | `number` | x translation    |
 | y     | `number` | y translation    |
 | r     | `number` | angle in radians |
+| sx    | `number` | x scaling        |
+| sy    | `number` | y scaling        |
 
 ### Usage
 ```lua
