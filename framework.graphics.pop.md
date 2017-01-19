@@ -1,10 +1,5 @@
-## framework.graphics.push()
+## framework.graphics.pop()
 Pops a transformation off of the stack
-
-### Arguments
-| Param              | Type     | Details                                |
-| ------------------ | -------- | -------------------------------------- |
-| mode **("model")** | `string` | `"model"`, `"view"`, or `"projection"` |
 
 ### Usage
 ```lua
