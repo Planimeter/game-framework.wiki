@@ -10,6 +10,10 @@ Draws text
 | r     | `number` | angle in radians |
 | sx    | `number` | x scaling        |
 | sy    | `number` | y scaling        |
+| ox    | `number` | x offset         |
+| oy    | `number` | y offset         |
+| kx    | `number` | x shearing       |
+| ky    | `number` | y shearing       |
 
 ### Usage
 ```lua
