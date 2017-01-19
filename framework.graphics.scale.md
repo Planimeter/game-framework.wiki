@@ -1,5 +1,5 @@
 ## framework.graphics.scale( x, y, z )
-Scales the `model` coordinates
+Scales the coordinate system
 
 ### Arguments
 | Param     | Type     | Details   |
