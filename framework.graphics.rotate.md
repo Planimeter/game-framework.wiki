@@ -1,5 +1,5 @@
 ## framework.graphics.rotate( angle )
-Rotates the `model` coordinates
+Rotates the coordinate system
 
 ### Arguments
 | Param | Type     | Details          |
