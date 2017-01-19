@@ -6,6 +6,10 @@ Graphics module
 * [`framework.graphics.rectangle()`](framework.graphics.rectangle)
 
 **Transformations**
+* [`framework.graphics.getMatrixMode()`](framework.graphics.getMatrixMode)
+* [`framework.graphics.setMatrixMode()`](framework.graphics.setMatrixMode)
+* [`framework.graphics.setPerspectiveProjection()`](framework.graphics.setPerspectiveProjection)
+* [`framework.graphics.setOrthographicProjection()`](framework.graphics.setOrthographicProjection)
 * [`framework.graphics.push()`](framework.graphics.push)
 * [`framework.graphics.pop()`](framework.graphics.pop)
 * [`framework.graphics.origin()`](framework.graphics.origin)
