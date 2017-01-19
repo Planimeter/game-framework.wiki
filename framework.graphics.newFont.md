@@ -1,10 +1,11 @@
-## framework.graphics.newFont( filename )
+## framework.graphics.newFont( filename, size )
 Loads a font
 
 ### Arguments
-| Param    | Type     | Details      |
-| -------- | -------- | ------------ |
-| filename | `string` | font to load |
+| Param         | Type     | Details      |
+| ------------- | -------- | ------------ |
+| filename      | `string` | font to load |
+| size **(16)** | `number` | px font size |
 
 ### Usage
 ```lua
