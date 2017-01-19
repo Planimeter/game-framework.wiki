@@ -1,6 +1,11 @@
 ## framework.graphics.setFont( font )
 Sets the current font
 
+### Arguments
+| Param | Type   | Details      |
+| ----- | ------ | ------------ |
+| font  | `font` |              |
+
 ### Usage
 ```lua
 local font = framework.graphics.newFont( "fonts/Vera.ttf" )
