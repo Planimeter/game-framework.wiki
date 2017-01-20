@@ -1,4 +1,4 @@
-## framework.graphics.getFramebuffer()
+## framework.graphics.getShader()
 Gets the currently bound shader
 
 ### See also
