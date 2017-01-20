@@ -2,9 +2,9 @@
 Sets the current font
 
 ### Arguments
-| Param | Type   | Details      |
-| ----- | ------ | ------------ |
-| font  | `font` |              |
+| Param | Type   | Details |
+| ----- | ------ | ------- |
+| font  | `font` |         |
 
 ### Usage
 ```lua
