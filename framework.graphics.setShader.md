@@ -7,6 +7,6 @@ Sets the currently bound shader
 | shader | `shader` |         |
 
 ### See also
-* [`framework.graphics.newFramebuffer()`](framework.graphics.newFramebuffer)
-* [`framework.graphics.getFramebuffer()`](framework.graphics.getFramebuffer)
-* [`framework.graphics.draw()`](framework.graphics.draw)
+* [`framework.graphics.newShader()`](framework.graphics.newShader)
+* [`framework.graphics.linkShader()`](framework.graphics.linkShader)
+* [`framework.graphics.getShader()`](framework.graphics.getShader)
