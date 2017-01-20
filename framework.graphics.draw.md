@@ -2,18 +2,18 @@
 Draws a drawable such as an `image`, `framebuffer` or `model`
 
 ### Arguments
-| Param    | Type       | Details          |
-| -------- | ---------- | ---------------- |
-| drawable | `drawable` | drawable to draw |
-| x        | `number`   | x translation    |
-| y        | `number`   | y translation    |
-| r        | `number`   | angle in radians |
-| sx       | `number`   | x scaling        |
-| sy       | `number`   | y scaling        |
-| ox       | `number`   | x offset         |
-| oy       | `number`   | y offset         |
-| kx       | `number`   | x shearing       |
-| ky       | `number`   | y shearing       |
+| Param       | Type       | Details          |
+| ----------- | ---------- | ---------------- |
+| drawable    | `drawable` | drawable to draw |
+| x **(0)**   | `number`   | x translation    |
+| y **(0)**   | `number`   | y translation    |
+| r **(0)**   | `number`   | angle in radians |
+| sx **(1)**  | `number`   | x scaling        |
+| sy **(sx)** | `number`   | y scaling        |
+| ox **(0)**  | `number`   | x offset         |
+| oy **(0)**  | `number`   | y offset         |
+| kx **(0)**  | `number`   | x shearing       |
+| ky **(0)**  | `number`   | y shearing       |
 
 ### Usage
 ```lua
