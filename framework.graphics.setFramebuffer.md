@@ -2,9 +2,9 @@
 Sets the currently bound framebuffer
 
 ### Arguments
-| Param       | Type          | Details     |
-| ----------- | ------------- | ----------- |
-| framebuffer | `framebuffer` |             |
+| Param       | Type          | Details |
+| ----------- | ------------- | ------- |
+| framebuffer | `framebuffer` |         |
 
 ### Usage
 ```lua
