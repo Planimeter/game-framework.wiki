@@ -8,5 +8,6 @@ Creates a shader
 | fragmentSource | `string` | fragment shader source code |
 
 ### See also
+* [`framework.graphics.linkShader()`](framework.graphics.linkShader)
 * [`framework.graphics.getShader()`](framework.graphics.getShader)
 * [`framework.graphics.setShader()`](framework.graphics.setShader)
