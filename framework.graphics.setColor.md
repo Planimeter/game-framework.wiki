@@ -2,9 +2,9 @@
 Sets the current color
 
 ### Arguments
-| Param    | Type    | Details                                         |
-| -------- | ------- | ----------------------------------------------- |
-| color    | `table` | r (0-255), g (0-255), b (0-255), a (0-1) values |
+| Param | Type    | Details                                         |
+| ----- | ------- | ----------------------------------------------- |
+| color | `table` | r (0-255), g (0-255), b (0-255), a (0-1) values |
 
 ### Usage
 ```lua
