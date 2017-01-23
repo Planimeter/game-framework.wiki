@@ -1,7 +1,8 @@
 Welcome to the lgameframework wiki!
 
 # Examples
-It’s pretty easy to get started with lgameframework, just check out these code snippets.
+It’s pretty easy to get started with lgameframework, just check out these code
+snippets.
 
 ## Drawing text
 ```lua

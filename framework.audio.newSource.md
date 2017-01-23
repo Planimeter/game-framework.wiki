@@ -2,7 +2,7 @@
 Loads a sound
 
 ### Arguments
-| Param    | Type     | Details.      |
+| Param    | Type     | Details       |
 | -------- | -------- | ------------- |
 | filename | `string` | sound to load |
 

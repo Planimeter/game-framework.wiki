@@ -2,7 +2,7 @@
 Plays a sound
 
 ### Arguments
-| Param  | Type    | Details.      |
+| Param  | Type    | Details       |
 | ------ | ------- | ------------- |
 | source | `sound` | sound to play |
 

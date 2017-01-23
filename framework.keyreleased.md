@@ -2,7 +2,7 @@
 Called when a key has been released
 
 ### Arguments
-| Param.   | Type      | Details               |
+| Param    | Type      | Details               |
 | -------- | --------- | --------------------- |
 | key      | `string`  | virtual key released  |
 | scancode | `string`  | physical key released |

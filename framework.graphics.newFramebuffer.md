@@ -1,7 +1,8 @@
 ## framework.graphics.newFramebuffer( width, height )
 Creates a framebuffer
 
-If `width` and `height` are not provided, they default to `framework.graphics.getSize()`.
+If `width` and `height` are not provided, they default to
+`framework.graphics.getSize()`.
 
 ### Arguments
 | Param  | Type     | Details               |
