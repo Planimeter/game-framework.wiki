@@ -1,5 +1,5 @@
 ## framework.graphics.setVSync( vsync )
-Sets Vsync for the current OpenGL context
+Sets VSync for the current OpenGL context
 
 ### Arguments
 | Param  | Type      | Details     |
