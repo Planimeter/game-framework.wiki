@@ -13,7 +13,7 @@ function framework.load()
 end
 
 function framework.draw()
-	framework.graphics.draw( whale, 300, 200 )
+	framework.graphics.draw( whale )
 end
 ```
 
