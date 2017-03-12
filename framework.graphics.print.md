@@ -21,3 +21,8 @@ function framework.draw()
 	framework.graphics.print( "Hello World!", 400, 300 )
 end
 ```
+
+### See also
+* [`framework.graphics.newFont()`](framework.graphics.newFont)
+* [`framework.graphics.getFont()`](framework.graphics.getFont)
+* [`framework.graphics.setFont()`](framework.graphics.setFont)
