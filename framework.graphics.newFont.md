@@ -16,3 +16,4 @@ framework.graphics.setFont( font )
 ### See also
 * [`framework.graphics.getFont()`](framework.graphics.getFont)
 * [`framework.graphics.setFont()`](framework.graphics.setFont)
+* [`framework.graphics.print()`](framework.graphics.print)
