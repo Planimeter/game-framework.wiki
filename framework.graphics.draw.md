@@ -25,3 +25,8 @@ function framework.draw()
 	framework.graphics.draw( whale, 300, 200 )
 end
 ```
+
+### See also
+* [`framework.graphics.newImage()`](framework.graphics.newImage)
+* [`framework.graphics.newFramebuffer()`](framework.graphics.newFramebuffer)
+* [`framework.graphics.newModel()`](framework.graphics.newModel)
